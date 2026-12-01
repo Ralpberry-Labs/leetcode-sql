@@ -1,0 +1,5 @@
+{
+  "description": "LeetCode SQL solutions: 60 classic problems (Top SQL 50 style) tested and explained by pattern: joins, NULL logic, GROUP BY, window functions, CTEs, gaps and islands. MySQL syntax plus a dialect cheat sheet for PostgreSQL, SQLite and SQL Server.",
+  "topics": ["leetcode-sql", "leetcode", "sql", "mysql", "sql-interview-questions", "window-functions", "cte", "leetcode-solutions", "sql-50", "data-analyst", "data-engineering", "interview-preparation", "postgresql"],
+  "pages": true
+}
